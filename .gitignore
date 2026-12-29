@@ -292,6 +292,5 @@ __pycache__/
 /src/aspnet-core/src/LTMCompanyNameFree.YoyoCmsTemplate.Web.Mvc/Connected Services/Application Insights/ConnectedService.json
 
 # env files
-.env
-.env.*
 !.env.example
+config.bat
