@@ -290,4 +290,8 @@ __pycache__/
 /src/aspnet-core/src/LTMCompanyNameFree.YoyoCmsTemplate.Web.Host/App_Data/
 /src/aspnet-core/src/LTMCompanyNameFree.YoyoCmsTemplate.Web.Mvc/App_Data/
 /src/aspnet-core/src/LTMCompanyNameFree.YoyoCmsTemplate.Web.Mvc/Connected Services/Application Insights/ConnectedService.json
-config.bat
+
+# env files
+.env
+.env.*
+!.env.example
